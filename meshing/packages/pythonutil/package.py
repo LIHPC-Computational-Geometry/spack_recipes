@@ -18,6 +18,7 @@ class Pythonutil(CMakePackage):
     depends_on("python", type=("build", "link"))
     # On a besoin de swig >= 4.0.0 :
     depends_on("swig@4:", type="build")
+    requires("^swig@4:", when="^guitoolkitsvariables@1.6:")
 
     variant("shared", default=True, description="Creation de bibliotheques dynamiques")
 
