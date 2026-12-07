@@ -64,6 +64,7 @@ jobs:
           spack add ${{ github.event.repository.name }}
           spack add python@3
           spack add py-pytest
+          spack add swig
           # Must set a version number > last version to take right variants in recipes
           export version_number=`spack info ${{ github.event.repository.name }} | grep -A 1 "Preferred version:" | tail -n 1 | awk {'print $1'}`
           echo $version_number
