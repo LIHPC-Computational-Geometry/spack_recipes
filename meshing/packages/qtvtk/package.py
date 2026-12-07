@@ -27,6 +27,7 @@ class Qtvtk(CMakePackage):
 
     variant("shared", default=True, description="Creation de bibliotheques dynamiques")
 
+    version("8.13.0", sha256="854c84a176a6de4762ec1777628cd56931e8875ac0d2bf6a1a986d7b11d6314b")
     version("8.12.1", sha256="4fdd8953ef126a5b3fefd3470e8746f52a6f3f957124c3a5ae31d8c0c1115670")
     version("8.12.0", sha256="7cc2389f2de34bc1557448b5f2e9cdf08991dd794f131c567ad3153e90afb81b")
     version("8.11.1", sha256="48a090298dc1e8e9cfe2492b2b2f080f588d29b4c6334ecee6a4e854152f19da")
